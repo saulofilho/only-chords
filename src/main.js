@@ -1,4 +1,4 @@
-const apiKey = "example";
+const apiKey = import.meta.env.VITE_OPENAI_API_KEY;
 const endpoint = "https://api.openai.com/v1/chat/completions";
 
 const form = document.querySelector("#chord-form");
