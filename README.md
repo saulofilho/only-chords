@@ -5,6 +5,7 @@
 ---
 
 ## ✨ Key Features
+
 - **Instant Chords:** Type the name of any song and get the complete chords immediately.  
 - **Clean Interface:** Minimalist design that highlights chords in a clear, organized layout.  
 - **Multi-Instrument Support:** Guitar, piano, and ukulele chord charts available.  
@@ -15,6 +16,7 @@
 ---
 
 ## 🎯 Benefits
+
 - Save time by skipping manual chord searches.  
 - Enhance practice sessions with reliable chord progressions.  
 - Perfect for live performances, rehearsals, or casual jam sessions.  
@@ -23,6 +25,7 @@
 ---
 
 ## 🌍 Target Audience
+
 - Music students learning chord progressions.  
 - Professional musicians needing quick references.  
 - Hobbyists who want to play their favorite songs effortlessly.  
